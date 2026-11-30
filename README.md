@@ -1,4 +1,34 @@
-BÁO CÁO THỰC HÀNH HỌC MÁY ỨNG DỤNGKho lưu trữ mã nguồn và kết quả các bài thực hành môn Học máy ứng dụng (Applied Machine Learning), gồm đầy đủ 9 buổi thực hành (54 bài tập) đã được chuẩn hóa theo đúng yêu cầu từng bài lab.1. Thông tin sinh viên & Học phầnHọ và tên: Châu Gia BảoMã số sinh viên: 2474802010021Khóa: K30 (Niên khóa 2024 - 2028)Khoa: Công nghệ Thông tin - Trường Đại học Văn LangGiảng viên hướng dẫn: ThS. Nguyễn Thái AnhNăm học: 2026 - 20272. Danh sách các bài thực hànhLabThư mụcChủ đềDữ liệu sử dụngLab 0101_Linear_RegressionHồi quy tuyến tínhdata/gia_nha.csvLab 0202_Logistic_RegressionHồi quy logisticdata/sinh_vien.csvLab 0303_Naive_BayesNaive Bayesdata/sinh_vien.csv, data/tin_nhan.csvLab 0404_KNNK láng giềng gần nhất (KNN)data/gia_nha.csv, data/hai_vang_trang.csv, data/sinh_vien_mo_rong.csvLab 0505_DecisionTree_RandomForestCây quyết định & Rừng ngẫu nhiêndata/gia_nha.csv, data/khach_vay.csvLab 0606_SVMMáy vectơ hỗ trợ (SVM)data/hai_vang_trang.csv, load_digitsLab 0707_DanhGiaMoHinhĐánh giá mô hìnhdata/sinh_vien_bo_hoc.csv, data/gia_nha.csv, load_digitsLab 0808_KMeansPhân cụm K-Means & DBSCANdata/khach_hang.csv, data/hai_vang_trang.csv, data/anh_mau.png, load_digitsLab 0909_MLPMạng nơ-ron nhiều lớp (MLP)data/xor.csv, data/hai_vang_trang.csv, data/gia_nha.csv, data/sinh_vien_mo_rong.csv, load_digits3. Cấu trúc thư mụcMachine-learning/
+# BÁO CÁO THỰC HÀNH HỌC MÁY ỨNG DỤNG
+
+Kho lưu trữ mã nguồn và kết quả các bài thực hành môn **Học máy ứng dụng (Applied Machine Learning)**, gồm đầy đủ 9 buổi thực hành (54 bài tập) đã được chuẩn hóa theo đúng yêu cầu từng bài lab.
+
+## 1. Thông tin sinh viên &amp; Học phần
+
+- **Họ và tên:** Châu Gia Bảo
+- **Mã số sinh viên:** 2474802010021
+- **Khóa:** K30 (Niên khóa 2024 - 2028)
+- **Khoa:** Công nghệ Thông tin - Trường Đại học Văn Lang
+- **Giảng viên hướng dẫn:** ThS. Nguyễn Thái Anh
+- **Năm học:** 2026 - 2027
+
+## 2. Danh sách các bài thực hành
+
+| Lab | Thư mục | Chủ đề | Dữ liệu sử dụng |
+| :-- | :-- | :-- | :-- |
+| Lab 01 | `01_Linear_Regression` | Hồi quy tuyến tính | `data/gia_nha.csv` |
+| Lab 02 | `02_Logistic_Regression` | Hồi quy logistic | `data/sinh_vien.csv` |
+| Lab 03 | `03_Naive_Bayes` | Naive Bayes | `data/sinh_vien.csv`, `data/tin_nhan.csv` |
+| Lab 04 | `04_KNN` | K láng giềng gần nhất (KNN) | `data/gia_nha.csv`, `data/hai_vang_trang.csv`, `data/sinh_vien_mo_rong.csv` |
+| Lab 05 | `05_DecisionTree_RandomForest` | Cây quyết định &amp; Rừng ngẫu nhiên | `data/gia_nha.csv`, `data/khach_vay.csv` |
+| Lab 06 | `06_SVM` | Máy vectơ hỗ trợ (SVM) | `data/hai_vang_trang.csv`, `load_digits` |
+| Lab 07 | `07_DanhGiaMoHinh` | Đánh giá mô hình | `data/sinh_vien_bo_hoc.csv`, `data/gia_nha.csv`, `load_digits` |
+| Lab 08 | `08_KMeans` | Phân cụm K-Means &amp; DBSCAN | `data/khach_hang.csv`, `data/hai_vang_trang.csv`, `data/anh_mau.png`, `load_digits` |
+| Lab 09 | `09_MLP` | Mạng nơ-ron nhiều lớp (MLP) | `data/xor.csv`, `data/hai_vang_trang.csv`, `data/gia_nha.csv`, `data/sinh_vien_mo_rong.csv`, `load_digits` |
+
+## 3. Cấu trúc thư mục
+
+```text
+Machine-learning/
 ├── README.md
 ├── 01_Linear_Regression/
 │   ├── data/
@@ -65,7 +95,26 @@ BÁO CÁO THỰC HÀNH HỌC MÁY ỨNG DỤNGKho lưu trữ mã nguồn và k�
     ├── baitap09/
     │   └── bai1.py ... bai6.py
     └── toc_do_hoc.png
-4. Hướng dẫn chạy mã nguồnYêu cầu môi trườngPython 3.9+Các thư viện: numpy, pandas, matplotlib, scikit-learn, pillowCài đặt nhanh các thư viện cần thiết:pip install numpy pandas matplotlib scikit-learn pillow
-Quy tắc chạy từng bàiLuôn đứng tại thư mục gốc của từng bài lab (không cd vào baitap0X) để đường dẫn tương đối data/... hoạt động đúng:cd 01_Linear_Regression
+```
+
+## 4. Hướng dẫn chạy mã nguồn
+
+### Yêu cầu môi trường
+- Python 3.9+
+- Các thư viện: `numpy`, `pandas`, `matplotlib`, `scikit-learn`, `pillow`
+
+Cài đặt nhanh các thư viện cần thiết:
+
+```bash
+pip install numpy pandas matplotlib scikit-learn pillow
+```
+
+### Quy tắc chạy từng bài
+Luôn đứng tại **thư mục gốc của từng bài lab** (không `cd` vào `baitap0X`) để đường dẫn tương đối `data/...` hoạt động đúng:
+
+```bash
+cd 01_Linear_Regression
 python3 baitap01/bai1.py
-Tương tự cho các lab từ 02_Logistic_Regression đến 09_MLP với lệnh python3 baitap0X/baiY.py.
+```
+
+Tương tự cho các lab từ `02_Logistic_Regression` đến `09_MLP` với lệnh `python3 baitap0X/baiY.py`.
